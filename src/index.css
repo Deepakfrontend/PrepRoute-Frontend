@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components {
+  .field {
+    @apply h-14 w-full rounded-lg border border-slate-200 px-4 text-base text-slate-800 outline-none transition focus:border-blue-400 disabled:bg-slate-50 disabled:text-slate-400;
+  }
+}
